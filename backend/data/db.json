@@ -1,0 +1,221 @@
+{
+  "users": [
+    {
+      "id": "user-001",
+      "name": "Alice Johnson",
+      "email": "alice@student.edu",
+      "password": "$2b$10$YuvFX.Rlb5ojUUnGanjAleJWesnx4vnHz8LEXOWiOdS.acRODX4Bu",
+      "role": "member",
+      "year": 2,
+      "clubId": null
+    },
+    {
+      "id": "user-002",
+      "name": "Bob President",
+      "email": "bob@club.edu",
+      "password": "$2b$10$fASR83XXR1vIxgsksMXB.OIcvlwNtrcGGGxih913bPcB4IpBtk3CW",
+      "role": "president_of_club",
+      "year": 3,
+      "clubId": "club-001"
+    },
+    {
+      "id": "user-003",
+      "name": "College Admin",
+      "email": "admin@college.edu",
+      "password": "$2b$10$iiYTC46Onh0FuTgjKA633OlLI2PpQNxH3a889ETYxPJsnDka2qINi",
+      "role": "college_admin",
+      "year": null,
+      "clubId": null
+    },
+    {
+      "id": "user-004",
+      "name": "New User",
+      "email": "new1786564382355@student.edu",
+      "password": "$2b$10$FOBOeqA6akFU4hyMfiWBveexTWGsfYUIq.UM00wuD/YiVJ9ywYHs6",
+      "role": "member",
+      "year": 2,
+      "clubId": null
+    },
+    {
+      "id": "user-005",
+      "name": "Injected",
+      "email": "inject1786564382355@student.edu",
+      "password": "$2b$10$o9wx0/Qojrx1QCt6qErLaOkjKlsnkAt0C01aIOnDpCG2DVnO6hKOu",
+      "role": "member",
+      "year": 3,
+      "clubId": null
+    }
+  ],
+  "clubs": [
+    {
+      "id": "club-001",
+      "name": "Robotics Club",
+      "description": "Robots, competitions, and hands-on projects.",
+      "presidentId": "user-002"
+    },
+    {
+      "id": "club-002",
+      "name": "Literature Society",
+      "description": "Readings, open-mics, and discussions.",
+      "presidentId": null
+    },
+    {
+      "id": "club-003",
+      "name": "AI & ML Club",
+      "description": "Workshops and collaborative AI/ML projects.",
+      "presidentId": null
+    },
+    {
+      "id": "club-004",
+      "name": "Coding Club",
+      "description": "Programming, competitive coding, and development activities.",
+      "presidentId": null
+    },
+    {
+      "id": "club-005",
+      "name": "Minerva Literary Society",
+      "description": "Poetry, literature, debates, and creative expression.",
+      "presidentId": null
+    }
+  ],
+  "events": [
+    {
+      "id": "event-001",
+      "clubId": "club-001",
+      "title": "Robotics Workshop",
+      "date": "2026-08-20",
+      "description": "A hands-on workshop covering robotics fundamentals and practical robot building.",
+      "registrationStart": "2026-08-10",
+      "registrationEnd": "2026-08-18",
+      "registrationUrl": "https://example.com/robotics-workshop"
+    },
+    {
+      "id": "event-002",
+      "clubId": "club-001",
+      "title": "RoboWars",
+      "date": "2026-09-05",
+      "description": "An inter-college robotics competition where teams compete in multiple challenges.",
+      "registrationStart": "2026-08-15",
+      "registrationEnd": "2026-09-01",
+      "registrationUrl": "https://example.com/robowars"
+    },
+    {
+      "id": "event-003",
+      "clubId": "club-002",
+      "title": "Open Mic Evening",
+      "date": "2026-08-22",
+      "description": "An evening of poetry, storytelling, readings, and open-mic performances.",
+      "registrationStart": "2026-08-12",
+      "registrationEnd": "2026-08-21",
+      "registrationUrl": "https://example.com/open-mic"
+    },
+    {
+      "id": "event-004",
+      "clubId": "club-002",
+      "title": "Literary Discussion",
+      "date": "2026-09-10",
+      "description": "A student-led discussion around contemporary literature and ideas.",
+      "registrationStart": "2026-08-25",
+      "registrationEnd": "2026-09-09",
+      "registrationUrl": "https://example.com/literary-discussion"
+    },
+    {
+      "id": "event-005",
+      "clubId": "club-003",
+      "title": "Introduction to Generative AI",
+      "date": "2026-08-25",
+      "description": "A beginner-friendly session introducing generative AI concepts and applications.",
+      "registrationStart": "2026-08-15",
+      "registrationEnd": "2026-08-24",
+      "registrationUrl": "https://example.com/gen-ai"
+    },
+    {
+      "id": "event-006",
+      "clubId": "club-003",
+      "title": "ML Project Showcase",
+      "date": "2026-09-15",
+      "description": "Students showcase machine learning projects and discuss their approaches.",
+      "registrationStart": "2026-09-01",
+      "registrationEnd": "2026-09-14",
+      "registrationUrl": "https://example.com/ml-showcase"
+    },
+    {
+      "id": "event-007",
+      "clubId": "club-004",
+      "title": "Competitive Programming Contest",
+      "date": "2026-08-28",
+      "description": "A programming contest featuring algorithmic and problem-solving challenges.",
+      "registrationStart": "2026-08-18",
+      "registrationEnd": "2026-08-27",
+      "registrationUrl": "https://example.com/coding-contest"
+    },
+    {
+      "id": "event-008",
+      "clubId": "club-005",
+      "title": "Poetry Performance",
+      "date": "2026-08-30",
+      "description": "A poetry performance featuring original and selected works by students.",
+      "registrationStart": "2026-08-18",
+      "registrationEnd": "2026-08-28",
+      "registrationUrl": "https://example.com/poetry"
+    }
+  ],
+  "exams": [
+    {
+      "id": "exam-001",
+      "year": 1,
+      "subject": "Mathematics",
+      "date": "2026-08-19",
+      "type": "Final"
+    },
+    {
+      "id": "exam-002",
+      "year": 1,
+      "subject": "Programming Fundamentals",
+      "date": "2026-08-22",
+      "type": "Final"
+    },
+    {
+      "id": "exam-003",
+      "year": 2,
+      "subject": "DBMS",
+      "date": "2026-08-20",
+      "type": "Final"
+    },
+    {
+      "id": "exam-004",
+      "year": 2,
+      "subject": "Data Structures",
+      "date": "2026-08-25",
+      "type": "Final"
+    },
+    {
+      "id": "exam-005",
+      "year": 3,
+      "subject": "Operating Systems",
+      "date": "2026-08-21",
+      "type": "Final"
+    },
+    {
+      "id": "exam-006",
+      "year": 3,
+      "subject": "Computer Networks",
+      "date": "2026-08-26",
+      "type": "Final"
+    },
+    {
+      "id": "exam-007",
+      "year": 4,
+      "subject": "Software Engineering",
+      "date": "2026-08-23",
+      "type": "Final"
+    },
+    {
+      "id": "exam-008",
+      "year": 4,
+      "subject": "Project Viva",
+      "date": "2026-08-27",
+      "type": "Viva"
+    }
+  ]
+}

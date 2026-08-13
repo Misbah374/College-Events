@@ -1,0 +1,68 @@
+:root {
+  --card-bg: #ffffff;
+  --surface: #fbfbfd;
+  --muted: #6b7280;
+}
+
+.auth-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+}
+.auth-card {
+  width: 520px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+.auth-card h2 { margin: 0 0 6px }
+.auth-card .muted { color: var(--muted); margin-bottom: 12px }
+.auth-form label { display:block; margin:12px 0 }
+.auth-form input, .auth-form select { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:6px }
+.form-error { color: #b00020; margin-top:8px }
+.auth-actions { display:flex; align-items:center; justify-content:space-between; margin-top:16px }
+.auth-actions .links a { cursor:pointer; color:var(--accent); margin-left:12px }
+.quick-login { margin-top:12px }
+.quick-list { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px }
+
+.btn { padding:8px 12px; border-radius:6px; border:1px solid var(--border); background:transparent; cursor:pointer }
+.btn.primary { background:var(--accent); color:white; border-color:transparent }
+
+.portal-root { display:flex; gap:20px; padding:24px; align-items:flex-start }
+.portal-sidebar { width:280px; background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px; box-sizing:border-box }
+.portal-main { flex:1 }
+.brand { font-weight:600; margin-bottom:12px }
+.user-card { background:white; padding:12px; border-radius:6px; border:1px solid var(--border); margin-bottom:12px }
+.user-name { font-weight:600 }
+.calendar-wrap { margin-top:12px }
+
+.sidebar-calendar { background:white; border:1px solid var(--border); border-radius:6px; padding:10px }
+.cal-header { margin-bottom:8px }
+.cal-month { font-weight:600 }
+
+.exam-list { display:flex; flex-direction:column; gap:8px; max-height:240px; overflow:auto }
+.exam-item { display:flex; gap:10px; align-items:flex-start }
+.exam-date { min-width:64px; font-weight:600; color:var(--accent); font-size:13px }
+.exam-info { flex:1 }
+.exam-subject { font-weight:600 }
+.small { font-size:12px }
+.cal-empty { padding:12px; font-size:13px }
+
+.cal-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:6px }
+.cal-weekday { font-size:12px; color:var(--muted) }
+.cal-day { height:28px; display:flex; align-items:center; justify-content:center; border-radius:6px; background:var(--surface); border:1px solid transparent }
+
+.portal-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px }
+.club-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px }
+.club-card { background:white; padding:12px; border-radius:8px; border:1px solid var(--border); display:flex; justify-content:space-between; align-items:center }
+.club-card h3 { margin:0 }
+.muted { color:var(--muted) }
+
+@media (max-width: 1024px) {
+  .portal-root { flex-direction:column; padding:16px }
+  .portal-sidebar { width:100% }
+}
